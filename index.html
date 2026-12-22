@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Point Converter 🎓</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 181</span>
+            <h1>🎓 GRADE POINT CONVERTER</h1>
+            <p>Konversi nilai angka kamu ke nilai huruf dan indeks prestasi (GPA) secara instan!</p>
+        </header>
+
+        <!-- Form Input Nilai Angka -->
+        <div class="input-section">
+            <label for="input-score">Masukkan Nilai Angka (0 - 100):</label>
+            <div class="input-unit">
+                <input type="number" id="input-score" placeholder="Contoh: 85" min="0" max="100">
+                <span>Skor</span>
+            </div>
+        </div>
+
+        <!-- Kartu Hasil Konversi -->
+        <div class="result-grid">
+            <div class="result-box letter">
+                <span class="res-title">Nilai Huruf</span>
+                <strong id="val-letter">-</strong>
+            </div>
+            <div class="result-box gpa">
+                <span class="res-title">Bobot (Skala 4.0)</span>
+                <strong id="val-gpa">0.00</strong>
+            </div>
+        </div>
+
+        <!-- Banner Predikat Keterangan -->
+        <div class="predicate-banner" id="predicate-banner">
+            <span>Predikat Keterangan:</span>
+            <strong id="val-predicate">Masukkan nilai terlebih dahulu ✨</strong>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
